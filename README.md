@@ -74,7 +74,7 @@ Python · pandas · NumPy · Matplotlib · seaborn · SciPy
 - `has_cabin` may partly reflect how records were compiled (cabins were more likely known for survivors), so treat its importance cautiously.
 
 ## Author
-**Wasim** · [GitHub](https://github.com/wasimciit)
+**Wasim** · [GitHub](https://github.com/wasimciit) · [LinkedIn](https://www.linkedin.com/in/muhammadwaseem02/)
 
 ## License
 MIT
